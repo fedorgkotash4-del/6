@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Робота із зображеннями</title>
+
+    <style>
+        .background-block {
+            width: 100%;
+            height: 50vh;
+            background-image: url("images/background.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        .base64-image {
+            width: 200px;
+            height: 200px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Завдання 1: Локальне зображення</h2>
+
+    <img src="images/photo.jpg"
+         width="300"
+         alt="Локальне зображення">
+
+    <h2>Завдання 2: Зображення з Інтернету</h2>
+
+    <a href="https://i.pinimg.com/736x/91/05/51/9105518fd4d1f6a8a19fd0f17c45909a.jpg" target="_blank">
+        <img src="https://i.pinimg.com/736x/91/05/51/9105518fd4d1f6a8a19fd0f17c45909a.jpg"
+             alt="Зображення з Інтернету"
+             width="300">
+    </a>
+
+
+<h2>Завдання 3: Зображення Base64</h2>
+
+<img class="base64-image"
+     src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9IjkwIiBmaWxsPSJ5ZWxsb3ciIHN0cm9rZT0ib3JhbmdlIiBzdHJva2Utd2lkdGg9IjUiLz48Y2lyY2xlIGN4PSI3MCIgY3k9IjgwIiByPSIxMCIgZmlsbD0iYmxhY2siLz48Y2lyY2xlIGN4PSIxMzAiIGN5PSI4MCIgcj0iMTAiIGZpbGw9ImJsYWNrIi8+PHBhdGggZD0iTTYwIDEzMFE4MCAxNjAgMTAwIDE2MFExMjAgMTYwIDE0MCAxMzAiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iNSIgZmlsbD0ibm9uZSIvPjwvc3ZnPg=="
+     alt="Base64 зображення">
+    <h2>Завдання 4: Фонове зображення</h2>
+
+    <div class="background-block"></div>
+
+</body>
+</html>
